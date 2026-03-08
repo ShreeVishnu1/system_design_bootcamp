@@ -11,8 +11,8 @@ sqlalchemy
 psycopg2-binary
 redis
 
-# # Authentication
-# fastapi-users[sqlalchemy]
+# Authentication
+fastapi-users[sqlalchemy]
 
 # # Kafka
 aiokafka

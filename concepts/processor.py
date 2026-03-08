@@ -62,7 +62,7 @@ class KafkaEventConsumer:
         try:
             async for msg in consumer.consumer:
                 event = Event(**msg.value)
-            
+                consumer.store_event(event)
                 irrigation_service = IrrigationService()
                 irrigation_service.create_irrigation_data(event)
 
