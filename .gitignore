@@ -71,6 +71,11 @@ shared/
 migrations/
 concepts_copy
 nginx/
+diagrams/
+DSA/
+ui/
+cache/
+
 alembic.ini
 .env
 .env.example
