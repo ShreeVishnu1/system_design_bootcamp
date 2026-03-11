@@ -18,19 +18,23 @@ fastapi-users[sqlalchemy]
 aiokafka
 
 
-# # AI / ML - RAG, Agentic
-# langchain
-# langchain-community
+# AI / ML - RAG, Agentic
+langchain
+langchain-community
 # langchain-openai
-# langgraph
-# qdrant-client
-# sentence-transformers
+# langchain-google  # add this for Google Gemini support
+langgraph
+qdrant-client
+sentence-transformers
+google-genai
+langchain-google-genai
+google-generativeai
 
 
-# # AI / ML - Computer Vision
-# torch
-# torchvision
-# ultralytics
-# roboflow
-# pillow
-# matplotlib
+# AI / ML - Computer Vision
+torch
+torchvision
+ultralytics
+roboflow
+pillow
+matplotlib

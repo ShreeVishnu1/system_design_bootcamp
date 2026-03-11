@@ -7,24 +7,24 @@ from openai import OpenAI
 ENV_PATH = os.path.join(os.path.dirname(__file__), ".env")
 load_dotenv(ENV_PATH)
 
-OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
-OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL")
-OPENAI_MODEL = os.getenv("OPENAI_MODEL")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+#GEMINI_BASE_URL = os.getenv("GEMINI_BASE_URL")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL")
 
-if not OPENAI_API_KEY:
-    raise ValueError("OPENAI_API_KEY not found in .env file")
-if not OPENAI_BASE_URL:
-    raise ValueError("OPENAI_BASE_URL not found in .env file")
-if not OPENAI_MODEL:
-    raise ValueError("OPENAI_MODEL not found in .env file")
+if not GEMINI_API_KEY:
+    raise ValueError("GEMINI_API_KEY not found in .env file")
+#if not GEMINI_BASE_URL:
+    #raise ValueError("GEMINI_BASE_URL not found in .env file")
+if not GEMINI_MODEL:
+    raise ValueError("GEMINI_MODEL not found in .env file")
 
 client = OpenAI(
-    api_key=OPENAI_API_KEY,
-    base_url=OPENAI_BASE_URL,
+    api_key=GEMINI_API_KEY,
+    
 )
 
 completion = client.chat.completions.create(
-  model=OPENAI_MODEL,
+  model=GEMINI_MODEL,
   messages=[
     { "role": "system", 
       "content": "You are a helpful AI assistant." },

@@ -53,5 +53,5 @@ def list_documents():
 @app.get("/search")
 def search_only(q: str = Query(...), n: int = Query(3)):
     """Search without LLM — shows just the retrieval step."""
-    results = rag.vectorstore.search(q, n_results=n)
+    results = rag.vector_store.search(q, n_results=n)
     return {"query": q, "results": results}
